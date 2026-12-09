@@ -101,3 +101,7 @@ background-color: #16213e;
 background: linear-gradient(135deg,
 #0f3460, #533483);
 }
+.modo-oscuro section .habilidades-tecnicas,
+.modo-oscuro section .habilidades-blandas {
+    background-color: #0F3460;
+}
